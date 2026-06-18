@@ -1,5 +1,3 @@
-# 👋 Hi there! I'm Gwang Hyeon Kim (김광현)
-
 **AI Convergence Robot Software Developer | Embedded Systems Engineer**
 
 하드웨어의 뼈대부터 인공지능의 시각까지, 신뢰할 수 있는 로봇 시스템을 만듭니다. 
